@@ -2,6 +2,42 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>http://kinghua0629.com/2026/12/29/Pips-Pond-EN/</loc>
+    
+    <lastmod>2026-12-29</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://kinghua0629.com/2026/12/29/Pips-Pond/</loc>
+    
+    <lastmod>2026-12-29</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://kinghua0629.com/2026/12/29/Terp-Daily/</loc>
+    
+    <lastmod>2026-12-29</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://kinghua0629.com/2026/12/29/Terp-Daily-EN/</loc>
+    
+    <lastmod>2026-12-29</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>http://kinghua0629.com/CV/index.html</loc>
     
     <lastmod>2026-07-30</lastmod>
@@ -11,18 +47,18 @@
   </url>
   
   <url>
-    <loc>http://kinghua0629.com/About-Me/index.html</loc>
+    <loc>http://kinghua0629.com/2026/01/19/hello-world/</loc>
     
-    <lastmod>2026-06-26</lastmod>
+    <lastmod>2026-07-15</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   
   <url>
-    <loc>http://kinghua0629.com/2026/01/19/hello-world/</loc>
+    <loc>http://kinghua0629.com/About-Me/index.html</loc>
     
-    <lastmod>2026-06-17</lastmod>
+    <lastmod>2026-06-26</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -56,15 +92,6 @@
   </url>
   
   <url>
-    <loc>http://kinghua0629.com/2026/04/01/%E6%88%91%E7%9A%84%E7%BE%8E%E6%9C%AC%E7%94%B3%E8%AF%B7/</loc>
-    
-    <lastmod>2026-04-11</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://kinghua0629.com/2026/01/21/%E7%AC%AC%E4%B8%80%E7%AF%87%E6%96%87%E7%AB%A0/</loc>
     
     <lastmod>2026-04-11</lastmod>
@@ -75,6 +102,24 @@
   
   <url>
     <loc>http://kinghua0629.com/2026/04/03/%E9%80%89%E6%A0%A1%E6%B1%82%E5%8A%A9/</loc>
+    
+    <lastmod>2026-04-11</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://kinghua0629.com/2026/04/01/%E6%88%91%E7%9A%84%E7%BE%8E%E6%9C%AC%E7%94%B3%E8%AF%B7/</loc>
+    
+    <lastmod>2026-04-11</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://kinghua0629.com/archives/index.html</loc>
     
     <lastmod>2026-04-11</lastmod>
     
@@ -101,16 +146,7 @@
   </url>
   
   <url>
-    <loc>http://kinghua0629.com/archives/index.html</loc>
-    
-    <lastmod>2026-04-11</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>http://kinghua0629.com/2026/02/16/CS50-Problem-Set-4/</loc>
+    <loc>http://kinghua0629.com/2026/02/16/CS50-Problem-Set-3/</loc>
     
     <lastmod>2026-04-11</lastmod>
     
@@ -128,7 +164,7 @@
   </url>
   
   <url>
-    <loc>http://kinghua0629.com/2026/02/21/CS50-Problem-Set-7/</loc>
+    <loc>http://kinghua0629.com/2026/02/16/CS50-Problem-Set-4/</loc>
     
     <lastmod>2026-04-11</lastmod>
     
@@ -137,7 +173,16 @@
   </url>
   
   <url>
-    <loc>http://kinghua0629.com/2026/02/16/CS50-Problem-Set-3/</loc>
+    <loc>http://kinghua0629.com/2026/02/16/CS50-Problem-Set-6/</loc>
+    
+    <lastmod>2026-04-11</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>http://kinghua0629.com/2026/02/21/CS50-Problem-Set-7/</loc>
     
     <lastmod>2026-04-11</lastmod>
     
@@ -164,15 +209,6 @@
   </url>
   
   <url>
-    <loc>http://kinghua0629.com/2026/02/16/CS50-Problem-Set-6/</loc>
-    
-    <lastmod>2026-04-11</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>http://kinghua0629.com/2026/01/21/First-Passage-Of-My-Blog/</loc>
     
     <lastmod>2026-04-11</lastmod>
@@ -191,7 +227,7 @@
   </url>
   
   <url>
-    <loc>http://kinghua0629.com/2026/02/16/CS50-Problem-Set-2/</loc>
+    <loc>http://kinghua0629.com/2026/02/10/CS50-Problem-Set-1/</loc>
     
     <lastmod>2026-04-11</lastmod>
     
@@ -200,7 +236,7 @@
   </url>
   
   <url>
-    <loc>http://kinghua0629.com/2026/02/10/CS50-Problem-Set-1/</loc>
+    <loc>http://kinghua0629.com/2026/02/16/CS50-Problem-Set-2/</loc>
     
     <lastmod>2026-04-11</lastmod>
     
@@ -211,7 +247,7 @@
 
   <url>
     <loc>http://kinghua0629.com/</loc>
-    <lastmod>2026-07-30</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -219,28 +255,56 @@
   
   <url>
     <loc>http://kinghua0629.com/tags/CS50/</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>http://kinghua0629.com/tags/GRE-writing/</loc>
-    <lastmod>2026-07-30</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>http://kinghua0629.com/tags/Announcements/</loc>
-    <lastmod>2026-07-30</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>http://kinghua0629.com/tags/GRE-writing/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>http://kinghua0629.com/tags/Project/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>http://kinghua0629.com/tags/macOS/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>http://kinghua0629.com/tags/Swift/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>http://kinghua0629.com/tags/iOS/</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>http://kinghua0629.com/tags/Application/</loc>
-    <lastmod>2026-07-30</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
@@ -249,28 +313,35 @@
   
   <url>
     <loc>http://kinghua0629.com/categories/CS50/</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>http://kinghua0629.com/categories/GRE/</loc>
-    <lastmod>2026-07-30</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>http://kinghua0629.com/categories/Announcements/</loc>
-    <lastmod>2026-07-30</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>http://kinghua0629.com/categories/GRE/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>http://kinghua0629.com/categories/Projects/</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>http://kinghua0629.com/categories/University-Application/</loc>
-    <lastmod>2026-07-30</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
